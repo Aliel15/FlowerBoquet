@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Flower Shop</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+        }
+
+        .top-bar{
+            background:black;
+            color:white;
+            text-align:center;
+            padding:8px;
+            font-size:14px;
+        }
+
+        .navbar{
+            padding:20px 0;
+        }
+
+        .hero{
+            background:#f8f8f8;
+            padding:80px 0;
+        }
+
+        .hero h1{
+            font-size:55px;
+            font-weight:bold;
+        }
+
+        .hero p{
+            margin:20px 0;
+            color:#666;
+        }
+
+        .btn-custom{
+            background:#ff5a5f;
+            color:white;
+            padding:12px 25px;
+            border:none;
+            border-radius:30px;
+            text-decoration:none;
+            display:inline-block;
+        }
+
+        .btn-custom:hover{
+            background:#e84b50;
+            color:white;
+        }
+
+        .feature-box{
+            text-align:center;
+            padding:20px;
+            border-radius:10px;
+            background:#fff;
+            box-shadow:0 0 10px rgba(0,0,0,0.08);
+            transition:0.3s;
+        }
+
+        .feature-box:hover{
+            transform:translateY(-5px);
+        }
+
+        .section-title{
+            text-align:center;
+            margin:70px 0 40px;
+        }
+
+        .product-card{
+            border:none;
+            transition:0.3s;
+            box-shadow:0 0 10px rgba(0,0,0,0.08);
+        }
+
+        .product-card:hover{
+            transform:translateY(-8px);
+        }
+
+        .card-img-top{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .price{
+            color:#ff5a5f;
+            font-weight:bold;
+            font-size:22px;
+        }
+
+        .middle-banner{
+            background:#f7f7f7;
+            padding:70px 0;
+        }
+
+        .team img{
+            width:150px;
+            height:150px;
+            border-radius:50%;
+            object-fit:cover;
+        }
+
+        .blog-card img{
+            height:220px;
+            object-fit:cover;
+        }
+
+        .newsletter{
+            background:#fafafa;
+            padding:70px 0;
+            text-align:center;
+        }
+
+        footer{
+            background:#111;
+            color:white;
+            padding:60px 0 20px;
+        }
+
+        footer ul{
+            list-style:none;
+            padding:0;
+        }
+
+        footer ul li{
+            margin-bottom:10px;
+            color:#bbb;
+        }
+
+        footer h5{
+            margin-bottom:20px;
+        }
+
+        .social-icons i{
+            margin-right:10px;
+            font-size:18px;
+        }
+
+    </style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    All bouquets 20% Off this week
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold fs-3" href="#">
+            FlowerShop
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Shop</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Pages</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            </ul>
+
+            <div>
+                <i class="fa fa-search me-3"></i>
+                <i class="fa fa-user me-3"></i>
+                <i class="fa fa-cart-shopping"></i>
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <h1>Happy Mother's Day</h1>
+
+                <p>
+                    Beautiful flowers for your loved ones.
+                </p>
+
+                <a href="#" class="btn-custom">
+                    Start Shopping
+                </a>
+            </div>
+
+            <div class="col-lg-6 text-center">
+                <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?q=80&w=1200&auto=format&fit=crop"
+                     class="img-fluid rounded"
+                     alt="">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="py-5">
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <i class="fa fa-truck fa-2x mb-3 text-danger"></i>
+                    <h5>Free Delivery</h5>
+                    <p>Orders above $100</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <i class="fa fa-leaf fa-2x mb-3 text-success"></i>
+                    <h5>Fresh Flowers</h5>
+                    <p>100% organic flowers</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <i class="fa fa-gift fa-2x mb-3 text-primary"></i>
+                    <h5>Gift Packing</h5>
+                    <p>Beautiful packaging</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <i class="fa fa-headset fa-2x mb-3 text-warning"></i>
+                    <h5>24/7 Support</h5>
+                    <p>Always ready to help</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="container">
+
+    <div class="section-title">
+        <h2>New Products</h2>
+        <p>Fresh flowers for every occasion</p>
+    </div>
+
+    <div class="row g-4">
+
+        <!-- PRODUCT 1 -->
+        <div class="col-md-3">
+            <div class="card product-card">
+
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=1000&auto=format&fit=crop"
+                     class="card-img-top"
+                     alt="Spring Flowers">
+
+                <div class="card-body text-center">
+                    <h5>Spring Flowers</h5>
+                    <p class="price">$25</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- PRODUCT 2 -->
+        <div class="col-md-3">
+            <div class="card product-card">
+
+                <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?q=80&w=1000&auto=format&fit=crop"
+                     class="card-img-top"
+                     alt="Pink Rose">
+
+                <div class="card-body text-center">
+                    <h5>Pink Rose</h5>
+                    <p class="price">$30</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- PRODUCT 3 -->
+        <div class="col-md-3">
+            <div class="card product-card">
+
+                <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?q=80&w=1000&auto=format&fit=crop"
+                     class="card-img-top"
+                     alt="White Tulip">
+
+                <div class="card-body text-center">
+                    <h5>White Tulip</h5>
+                    <p class="price">$28</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- PRODUCT 4 -->
+        <div class="col-md-3">
+            <div class="card product-card">
+
+                <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?q=80&w=1000&auto=format&fit=crop"
+                     class="card-img-top"
+                     alt="Purple Bouquet">
+
+                <div class="card-body text-center">
+                    <h5>Purple Bouquet</h5>
+                    <p class="price">$35</p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MIDDLE SECTION -->
+<section class="middle-banner mt-5">
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=1200&auto=format&fit=crop"
+                     class="img-fluid rounded">
+            </div>
+
+            <div class="col-lg-6">
+
+                <h2>Surprise Your Valentine</h2>
+
+                <p class="mt-3">
+                    Beautiful flowers carefully prepared for your loved one.
+                </p>
+
+                <ul>
+                    <li>Fresh handpicked flowers</li>
+                    <li>Premium packaging</li>
+                    <li>Fast delivery</li>
+                </ul>
+
+                <a href="#" class="btn-custom mt-3">
+                    Read More
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- TEAM -->
+<section class="container">
+
+    <div class="section-title">
+        <h2>Flower Experts</h2>
+        <p>Meet our creative florists</p>
+    </div>
+
+    <div class="row text-center team g-4">
+
+        <div class="col-md-3">
+            <img src="https://randomuser.me/api/portraits/women/1.jpg">
+            <h5 class="mt-3">Maria</h5>
+            <p>Florist</p>
+        </div>
+
+        <div class="col-md-3">
+            <img src="https://randomuser.me/api/portraits/women/2.jpg">
+            <h5 class="mt-3">Sarah</h5>
+            <p>Designer</p>
+        </div>
+
+        <div class="col-md-3">
+            <img src="https://randomuser.me/api/portraits/women/3.jpg">
+            <h5 class="mt-3">Emily</h5>
+            <p>Manager</p>
+        </div>
+
+        <div class="col-md-3">
+            <img src="https://randomuser.me/api/portraits/women/4.jpg">
+            <h5 class="mt-3">Anna</h5>
+            <p>Florist</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BLOG -->
+<section class="container">
+
+    <div class="section-title">
+        <h2>From Our Blog</h2>
+        <p>Latest flower stories and updates</p>
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card blog-card">
+
+                <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?q=80&w=1200&auto=format&fit=crop"
+                     class="card-img-top">
+
+                <div class="card-body">
+                    <h5>Flower Beauty</h5>
+
+                    <p>
+                        Discover beautiful flowers for every special moment.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card blog-card">
+
+                <img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?q=80&w=1200&auto=format&fit=crop"
+                     class="card-img-top">
+
+                <div class="card-body">
+                    <h5>Local Florists</h5>
+
+                    <p>
+                        Meet our professional flower designers.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card blog-card">
+
+                <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?q=80&w=1200&auto=format&fit=crop"
+                     class="card-img-top">
+
+                <div class="card-body">
+                    <h5>Flower Power</h5>
+
+                    <p>
+                        Flowers that brighten your day instantly.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter mt-5">
+
+    <div class="container">
+
+        <h2>Join The Colorful Bunch!</h2>
+
+        <div class="row justify-content-center mt-4">
+
+            <div class="col-md-6">
+
+                <div class="input-group">
+
+                    <input type="email"
+                           class="form-control"
+                           placeholder="Enter your email">
+
+                    <button class="btn btn-dark">
+                        Subscribe
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-md-4">
+
+                <h3>FlowerShop</h3>
+
+                <p>
+                    A perfect blend of creativity and flowers.
+                </p>
+
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-twitter"></i>
+                </div>
+
+            </div>
+
+            <div class="col-md-2">
+                <h5>Information</h5>
+
+                <ul>
+                    <li>About</li>
+                    <li>Contact</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+
+            <div class="col-md-2">
+                <h5>Account</h5>
+
+                <ul>
+                    <li>Login</li>
+                    <li>Orders</li>
+                    <li>Wishlist</li>
+                </ul>
+            </div>
+
+            <div class="col-md-2">
+                <h5>Help</h5>
+
+                <ul>
+                    <li>FAQs</li>
+                    <li>Support</li>
+                    <li>Privacy</li>
+                </ul>
+            </div>
+
+            <div class="col-md-2">
+                <h5>Customer Service</h5>
+
+                <ul>
+                    <li>Shipping</li>
+                    <li>Returns</li>
+                    <li>Terms</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <hr class="bg-light">
+
+        <p class="text-center">
+            © 2026 FlowerShop. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
